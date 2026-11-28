@@ -7,7 +7,7 @@ on:
     branches: [ main ]
 
 env:
-  NOTEBOOKS_DIR: examples
+  NOTEBOOKS_DIR: prezki
   OUTPUT_DIR: _site
   RENDER_FORMAT: html,pdf
 
