@@ -1,4 +1,4 @@
-name: Execute and render prezki
+name: Execute and render Examples
 
 on:
   push:
@@ -8,11 +8,8 @@ on:
 
 env:
   NOTEBOOKS_DIR: prezki
-  OUTPUT_DIR: prezki
-  RENDER_FORMAT: pdf
-
-permissions:
-  contents: write
+  OUTPUT_DIR: _site
+  RENDER_FORMAT: html,pdf
 
 jobs:
   quarto-render:
