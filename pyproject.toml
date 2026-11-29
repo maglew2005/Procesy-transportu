@@ -1,25 +1,18 @@
 [build-system]
-requires = ["setuptools", "wheel"]
+requires = ["setuptools"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "agh-mpts"
+name = "projekt-transport-ecoli"
 version = "0.1.0"
-requires-python = ">=3.11"
-
 dependencies = [
-    "nbclient",
-    "jupyter",
-    "ipykernel",
-    "pyyaml",
-    "scipy",
-    "pint",
-    "open-atmos-jupyter-utils",
-    "matplotlib",
-    "numba",
+    "numpy",
     "pandas",
-    "sympy",
+    "matplotlib",
+    "pint",
+    "jupyter",
+    "numba",
 ]
 
-[tool.setuptools]
-packages = []
+[tool.setuptools.packages.find]
+include = ["src*"]
