@@ -8,7 +8,7 @@ on:
 
 env:
   NOTEBOOKS_DIR: prezki
-  OUTPUT_DIR: _site
+  OUTPUT_DIR: prezki
   RENDER_FORMAT: html,pdf
 
 jobs:
