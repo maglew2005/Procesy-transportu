@@ -1,4 +1,4 @@
-name: Execute and render Examples
+name: Execute and render raports
 
 on:
   push:
@@ -7,8 +7,8 @@ on:
     branches: [ main ]
 
 env:
-  NOTEBOOKS_DIR: prezki
-  OUTPUT_DIR: prezki
+  NOTEBOOKS_DIR: raport
+  OUTPUT_DIR: raport
   RENDER_FORMAT: html,pdf
 
 jobs:
